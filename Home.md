@@ -2,4 +2,4 @@ Welcome to the **sparklestick** wiki! Here you'll find more informal documentati
 
 ## Hardware
 
-* Build guide
+* [[Build Guide]]
