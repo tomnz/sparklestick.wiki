@@ -36,7 +36,7 @@ Finally, place the Scroll pHAT HD over the Button SHIM, with the LED side obscur
 
 If everything fits, it should look a lot like this:
 
-_Insert image here..._
+[[/images/buttons.jpg|Buttons]]
 
 Now, we're ready to start soldering! Take off the two HATs, so you're just dealing with the Pi and header. Solder the header to the Pi (again, with the long pins through the GPIO holes). If you haven't soldered a header before, check out a guide like [this one from Pimoroni](https://learn.pimoroni.com/tutorial/sandyj/soldering-phats).
 
@@ -44,7 +44,9 @@ Now place the Button SHIM in its position. This part of the build requires the m
 
 If you want to double-check that you have a solid connection with the SHIM, you can stop at this point and try installing and running some of the examples from the Button SHIM's [Python library](https://github.com/pimoroni/button-shim) on the Pi.
 
-Next we need to install the Scroll pHAT HD. While optional, I'd recommend applying a few layers of electrical tape to the mini HDMI port on the Pi, and some small pieces of foam tape (something like [these](https://www.amazon.com/3M-311DC-Mounting-Squares-48-Squares/dp/B000KKPHZ8/)) to the micro USB ports. This both ensures that no shorts can occur between the pHAT and Pi, but also provides some padding for structural integrity, and makes it easier to get the pHAT to sit perfectly parallel over the Pi.
+Next we need to install the Scroll pHAT HD. While optional, I'd recommend applying a few layers of electrical tape to the mini HDMI port on the Pi, and some small pieces of foam tape (something like [these](https://www.amazon.com/3M-311DC-Mounting-Squares-48-Squares/dp/B000KKPHZ8/)) to the micro USB ports. This both ensures that no shorts can occur between the pHAT and Pi, but also provides some padding for structural integrity, and makes it easier to get the pHAT to sit perfectly parallel over the Pi. You can see the foam tape in this image:
+
+[[/images/ports.jpg|Ports]]
 
 Once you're ready, seat the Scroll pHAT HD over the Button SHIM, get it lined up, and carefully solder onto the corner header pins to fix it in position. Ideally, the pins will sit flush with the pHAT board, and you'll get very neat solder contacts. Again, you could choose to just solder the necessary pinouts here, but I opted to solder everything for a consistent look and increased build strength.
 
